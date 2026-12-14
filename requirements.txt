@@ -1,0 +1,8 @@
+flask
+gunicorn
+opencv-python-headless
+numpy
+pytesseract
+requests
+python-whois
+google-genai
