@@ -225,7 +225,7 @@ def get_ai_explanation(content_text, report):
         نتيجة الفحص التقني: {report}
         اشرح للمستخدم بـ 3 أسطر فقط شنو السالفة، وإذا بيه خطر كوله بوضوح إياك تفتحه وليش، وإذا سليم طمّنه.
         """
-        res = client.models.generate_content(model="gemini-2.5-flash", contents=prompt)
+        res = client.models.generate_content(model="gemini-3.5-flash-lite", contents=prompt)
         return res.text
     except Exception as e:
         return f"تعذر الاتصال بـ Gemini AI: {e}"
